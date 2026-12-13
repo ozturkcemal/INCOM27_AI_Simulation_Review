@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Data for: Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective"
+version: 1.0.0
+date-released: 2026-12-13
+license: CC-BY-4.0
+repository-code: "https://github.com/ozturkcemal/INCOM27_AI_Simulation_Review"
+authors:
+  - family-names: Tan
+    given-names: Xiaotong
+    affiliation: "Munster Technological University and Rinn Artificial Intelligence, Ireland"
+  - family-names: Öztürk
+    given-names: Cemalettin
+    affiliation: "Munster Technological University and Rinn Artificial Intelligence, Ireland"
+keywords:
+  - simulation
+  - large language models
+  - model validation
+  - supply chain management
+  - scoping review
+abstract: >-
+  Coded data of a structured scoping review of studies in which AI builds a
+  simulation model of an operations system: the 32 counted studies with their
+  coding, the 71 database records read in full with their outcomes, and the
+  exact search strings and record flow.
