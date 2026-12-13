@@ -1,0 +1,57 @@
+# Can AI build credible simulation models? Review data
+
+Data for the paper:
+
+> Tan, X. and Öztürk, C. (2027). Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective. Submitted to the IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2027).
+
+The review covers studies in which AI builds a simulation model of an operations system. Their credibility is graded with a framework based on the verification and validation (V&V) of Sargent (2013, *Journal of Simulation* 7(1), 12–24), and they are read from a supply chain perspective through the SCOR Digital Standard.
+
+## Files
+
+| File | Content |
+|---|---|
+| `counted_studies.csv` | The 32 counted studies with their coding (one row per study; a study reported in two papers has both in one row, separated by `|`) |
+| `full_text_records.csv` | The 71 database records read in full, with their outcome and, for exclusions, the reason |
+| `search_and_screening.md` | Exact search strings, search date and the record flow behind Fig. 2 |
+
+Abstracts are not included: they remain subject to the publishers' and databases' terms.
+
+## Coding scheme (`counted_studies.csv`)
+
+**source**: how the study entered the review. Database search (Scopus, IEEE Xplore, or both), domain knowledge, or citation tracking. A study retrieved by the database search is credited to it.
+
+**scor_plan … scor_return**: SCOR Digital Standard processes the generated model represents (`yes`, `in part`, `no`).
+
+**simulation_method**: simulation paradigm of the generated model.
+
+**ai_type**: `Pre-LLM machine learning`; `Frontier LLM` (accessed through a provider's service); `Open-weight LLM` (weights public); `Both` (frontier and open-weight); `LLM not named`. **ai_models** lists the models reported.
+
+**level**: highest level of validation evidence reported (operational validation, ordinal 0–4):
+
+| Level | Meaning |
+|---|---|
+| 0 | The model is generated, but no run is reported |
+| 1 | The model runs |
+| 2 | The model matches a reference model (an expert-built model, or the known structure or behaviour of one) |
+| 3 | Beyond comparison with a reference model: real data, statistical equivalence or an analytical benchmark |
+| 4 | Calibrated uncertainty, including the variation from generating the model more than once |
+
+Level 4 extends Sargent's operational validation; no counted study reaches it.
+
+**verification_group**: highest group of computerized-model verification reached, in the order `None` < `Execution only` < `Static checks` < `Automated checks and repair` < `Systematic testing`; `No code / not assessable` when no code is generated or the text could not be assessed.
+
+**conceptual_model_check**: `Checked by a person`; `Exposed; person check designed` (an intermediate representation a person could check, but no check reported); `Exposed; automated or no check`; `None reported`; `Not assessable`.
+
+**independent_check**: whether anything outside the generating pipeline checks the model. `In workflow (person reviews)`; `Evaluation only` (comparison with a known reference in the paper's evaluation); `Evaluation only, plus a reference-free automated check`; `None`; `Not assessable`. Checks by an LLM agent within the same pipeline are not counted as independent.
+
+**validation_evidence**, **verification_evidence**: short notes on the evidence behind the codes.
+
+One author coded the studies and the other checked the coding. One study (Bergmann et al., 2017) was coded from its abstract, as the full text was not accessible.
+
+## Outcomes (`full_text_records.csv`)
+
+`Counted study` (with its `study_id`), `Review (background)`, `Excluded at full text` (reason: AI only uses an existing or hand-built model; no simulation model generated; model generated without AI; machine-level or static 3D model), or `Not counted: generation study outside operations`. `found_in` gives the database(s) that retrieved the record.
+
+## Licence
+
+Data released under CC BY 4.0.
