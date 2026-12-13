@@ -4,7 +4,7 @@ Data for the paper:
 
 > Tan, X. and Öztürk, C. (2027). Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective. Submitted to the IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2027).
 
-**Version note:** release v1.0 is the data exactly as submitted with the INCOM 2027 paper and matches all counts reported in it. Later releases (corrections, extensions) are added as new versions; v1.0 stays available from the Zenodo record.
+**Version note:** release v1.0 is the data exactly as submitted with the INCOM 2027 paper and matches all counts reported in it. Later releases (corrections, extensions) are added as new versions; v1.0 stays available from the Zenodo record. v1.1 adds a `url` column (a DOI link, or a handle link where no DOI exists) to both CSV files; the codes and all counts are unchanged.
 
 The review covers studies in which AI builds a simulation model of an operations system. Their credibility is graded with a framework based on the verification and validation (V&V) of Sargent (2013, *Journal of Simulation* 7(1), 12–24), and they are read from a supply chain perspective through the SCOR Digital Standard.
 
@@ -19,6 +19,8 @@ The review covers studies in which AI builds a simulation model of an operations
 Abstracts are not included: they remain subject to the publishers' and databases' terms.
 
 ## Coding scheme (`counted_studies.csv`)
+
+**doi**, **url**: the DOI where one exists, and a resolvable link to each paper (`https://doi.org/…`, or a handle link). Rows with two papers list both, separated by `|`.
 
 **source**: how the study entered the review. Database search (Scopus, IEEE Xplore, or both), domain knowledge, or citation tracking. A study retrieved by the database search is credited to it.
 
