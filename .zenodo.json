@@ -5,7 +5,7 @@
     {"name": "Tan, Xiaotong", "affiliation": "Munster Technological University and Rinn Artificial Intelligence, Ireland"},
     {"name": "Öztürk, Cemalettin", "affiliation": "Munster Technological University and Rinn Artificial Intelligence, Ireland"}
   ],
-  "description": "Coded data of a structured scoping review of studies in which AI builds a simulation model of an operations system: the 32 counted studies with their coding, the 71 database records read in full with their outcomes, and the exact search strings and record flow. Release v1.0 is the data as submitted with the IFAC INCOM 2027 paper.",
+  "description": "Coded data of a structured scoping review of studies in which AI builds a simulation model of a supply chain process: the 32 counted studies with their coding, the 71 database records read in full with their outcomes, and the exact search strings and record flow. Release v1.2 is the data as submitted with the IFAC INCOM 2027 paper.",
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": ["simulation", "large language models", "model validation", "supply chain management", "scoping review"]

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these data, please cite them as below."
 type: dataset
 title: "Data for: Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective"
-version: 1.0.0
-date-released: 2026-12-13
+version: 1.2.0
+date-released: 2026-12-14
 license: CC-BY-4.0
 repository-code: "https://github.com/ozturkcemal/INCOM27_AI_Simulation_Review"
 authors:
@@ -21,6 +21,6 @@ keywords:
   - scoping review
 abstract: >-
   Coded data of a structured scoping review of studies in which AI builds a
-  simulation model of an operations system: the 32 counted studies with their
+  simulation model of a supply chain process: the 32 counted studies with their
   coding, the 71 database records read in full with their outcomes, and the
   exact search strings and record flow.

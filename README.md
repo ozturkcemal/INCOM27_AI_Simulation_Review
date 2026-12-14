@@ -4,9 +4,9 @@ Data for the paper:
 
 > Tan, X. and Öztürk, C. (2027). Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective. Submitted to the IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2027).
 
-**Version note:** release v1.0 is the data exactly as submitted with the INCOM 2027 paper and matches all counts reported in it. Later releases (corrections, extensions) are added as new versions; v1.0 stays available from the Zenodo record. v1.1 adds a `url` column (a DOI link, or a handle link where no DOI exists) to both CSV files; the codes and all counts are unchanged.
+**Version note:** release v1.2 is the data as submitted with the INCOM 2027 paper and matches all counts reported in it. Earlier releases stay available from the Zenodo record: v1.0 was the first release; v1.1 added a `url` column (a DOI link, or a handle link where no DOI exists) to both CSV files; v1.2 aligns the wording with the submitted paper (scope stated as a supply chain process, SCOR process names, level definitions, indexing years) and renames one outcome label. The codes and all counts are the same in v1.0, v1.1 and v1.2. Later releases (corrections, extensions) are added as new versions.
 
-The review covers studies in which AI builds a simulation model of an operations system. Their credibility is graded with a framework based on the verification and validation (V&V) of Sargent (2013, *Journal of Simulation* 7(1), 12–24), and they are read from a supply chain perspective through the SCOR Digital Standard.
+The review covers studies in which AI builds a simulation model of a supply chain process. Their credibility is graded with a framework based on the verification and validation (V&V) of Sargent (2013, *Journal of Simulation* 7(1), 12–24), and they are mapped to the processes of the SCOR Digital Standard.
 
 ## Files
 
@@ -24,7 +24,7 @@ Abstracts are not included: they remain subject to the publishers' and databases
 
 **source**: how the study entered the review. Database search (Scopus, IEEE Xplore, or both), domain knowledge, or citation tracking. A study retrieved by the database search is credited to it.
 
-**scor_plan … scor_return**: SCOR Digital Standard processes the generated model represents (`yes`, `in part`, `no`).
+**scor_plan … scor_return**: SCOR Digital Standard processes the generated model represents (`yes`, `in part`, `no`): Plan, Order, Source, Transform, Fulfill (column `scor_fulfil`) and Return. The seventh SCOR process, Orchestrate, covers strategy and business rules and is not coded.
 
 **simulation_method**: simulation paradigm of the generated model.
 
@@ -36,8 +36,8 @@ Abstracts are not included: they remain subject to the publishers' and databases
 |---|---|
 | 0 | The model is generated, but no run is reported |
 | 1 | The model runs |
-| 2 | The model matches a reference model (an expert-built model, or the known structure or behaviour of one) |
-| 3 | Beyond comparison with a reference model: real data, statistical equivalence or an analytical benchmark |
+| 2 | The model matches a reference model in structure or point outputs (an expert-built model, or the known structure or behaviour of one) |
+| 3 | Beyond such matching: the model matches real-system data, is statistically equivalent to a reference model, or agrees with an analytical benchmark |
 | 4 | Calibrated uncertainty, including the variation from generating the model more than once |
 
 Level 4 extends Sargent's operational validation; no counted study reaches it.
@@ -50,11 +50,11 @@ Level 4 extends Sargent's operational validation; no counted study reaches it.
 
 **validation_evidence**, **verification_evidence**: short notes on the evidence behind the codes.
 
-One author coded the studies and the other checked the coding. One study (Bergmann et al., 2017) was coded from its abstract, as the full text was not accessible.
+One author coded the studies and the other checked the coding; disagreements were resolved by discussion. Data validity, part of the framework, was not coded separately. One study (Bergmann et al., 2017) was coded from its abstract, as the full text was not accessible.
 
 ## Outcomes (`full_text_records.csv`)
 
-`Counted study` (with its `study_id`), `Review (background)`, `Excluded at full text` (reason: AI only uses an existing or hand-built model; no simulation model generated; model generated without AI; machine-level or static 3D model), or `Not counted: generation study outside operations`. `found_in` gives the database(s) that retrieved the record.
+`Counted study` (with its `study_id`), `Review (background)`, `Excluded at full text` (reason: AI only uses an existing or hand-built model; no simulation model generated; model generated without AI; machine-level or static 3D model), or `Not counted: generation study outside supply chain` (one study, on multi-robot systems). `found_in` gives the database(s) that retrieved the record.
 
 ## Licence
 

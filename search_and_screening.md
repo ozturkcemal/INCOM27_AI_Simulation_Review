@@ -1,6 +1,6 @@
 # Search and screening record
 
-Database search run on 7 December 2026, for publications from 2016 to 2026, in Scopus and IEEE Xplore.
+Database search run on 7 December 2026, for records indexed from 2016 to 2026, in Scopus and IEEE Xplore. The earliest counted study, a 2015 Winter Simulation Conference paper, is indexed under 2016.
 The query has two parts joined by OR: part (i) combines AI terms with discrete-event simulation and operations terms; part (ii) captures studies in which AI generates a simulation model, including those that do not mention discrete-event simulation.
 
 ## Scopus (advanced search)
@@ -35,7 +35,7 @@ The IEEE Xplore results were retrieved in sub-searches of this query, then merge
 | &nbsp;&nbsp;Counted studies | 28 |
 | &nbsp;&nbsp;Reviews (background) | 24 |
 | &nbsp;&nbsp;Excluded at full text | 18 |
-| &nbsp;&nbsp;Generation study outside operations (mentioned, not counted) | 1 |
+| &nbsp;&nbsp;Generation study outside supply chain (multi-robot systems; not counted) | 1 |
 | Counted studies from other sources (domain knowledge 2, citation tracking 2) | 4 |
 | **Counted studies** (`counted_studies.csv`) | **32** |
 
