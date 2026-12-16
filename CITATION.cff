@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these data, please cite them as below."
 type: dataset
 title: "Data for: Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective"
-version: 1.3.0
+version: 1.4.0
 date-released: 2026-12-16
 license: CC-BY-4.0
 repository-code: "https://github.com/ozturkcemal/INCOM27_AI_Simulation_Review"

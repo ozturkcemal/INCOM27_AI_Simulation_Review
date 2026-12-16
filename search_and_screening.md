@@ -26,6 +26,7 @@ The IEEE Xplore results were retrieved in sub-searches of this query, then merge
 | Records identified | 2,820 |
 | Duplicates removed (27 within Scopus, 284 across databases) | 311 |
 | Records screened (title, keywords and, where needed, abstract) | 2,509 |
+| &nbsp;&nbsp;Abstracts read at screening | 654 |
 | Excluded at screening | 2,438 |
 | &nbsp;&nbsp;No AI-built simulation model | 2,149 |
 | &nbsp;&nbsp;Model generated without AI | 80 |
