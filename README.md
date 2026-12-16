@@ -4,7 +4,7 @@ Data for the paper:
 
 > Tan, X. and Öztürk, C. (2027). Can AI Build Credible Simulation Models? A Review from a Supply Chain Perspective. Submitted to the IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2027).
 
-**Version note:** release v1.2 is the data as submitted with the INCOM 2027 paper and matches all counts reported in it. Earlier releases stay available from the Zenodo record: v1.0 was the first release; v1.1 added a `url` column (a DOI link, or a handle link where no DOI exists) to both CSV files; v1.2 aligns the wording with the submitted paper (scope stated as a supply chain process, SCOR process names, level definitions, indexing years) and renames one outcome label. The codes and all counts are the same in v1.0, v1.1 and v1.2. Later releases (corrections, extensions) are added as new versions.
+**Version note:** release v1.3 is the data as submitted with the INCOM 2027 paper and matches all counts reported in it. Earlier releases stay available from the Zenodo record: v1.0 was the first release; v1.1 added a `url` column (a DOI link, or a handle link where no DOI exists) to both CSV files; v1.2 aligns the wording with the submitted paper (scope stated as a supply chain process, SCOR process names, level definitions, indexing years) and renames one outcome label; v1.3 adds the list of framings of the task (below). The codes and all counts are the same in v1.0 to v1.3. Later releases (corrections, extensions) are added as new versions.
 
 The review covers studies in which AI builds a simulation model of a supply chain process. Their credibility is graded with a framework based on the verification and validation (V&V) of Sargent (2013, *Journal of Simulation* 7(1), 12–24), and they are mapped to the processes of the SCOR Digital Standard.
 
@@ -55,6 +55,21 @@ One author coded the studies and the other checked the coding; disagreements wer
 ## Outcomes (`full_text_records.csv`)
 
 `Counted study` (with its `study_id`), `Review (background)`, `Excluded at full text` (reason: AI only uses an existing or hand-built model; no simulation model generated; model generated without AI; machine-level or static 3D model), or `Not counted: generation study outside supply chain` (one study, on multi-robot systems). `found_in` gives the database(s) that retrieved the record.
+
+## Framings of the task
+
+The paper notes that the counted studies and their forerunners describe the same task, AI building a simulation model, in at least eight ways in titles and keywords. The eight framings, each with an example of a title that uses it:
+
+| Framing | Example (title) |
+|---|---|
+| Digital twin generation | Lugaresi and Matta (2021), "Automated manufacturing system discovery and digital twin generation" (forerunner; `full_text_records.csv`) |
+| LLM-driven simulation | Chen et al. (2026), "LLM-driven Unity3D simulation for urban low-altitude logistics system using Model Context Protocol" (S06) |
+| Automatic model generation | Elbasheer et al. (2026), "Natural language-driven production planning: integrating large language models with automatic simulation model generation in manufacturing systems" (S10) |
+| Agentic simulation | Pernas-Álvarez and Crespo-Pereira (2026), "Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case" (S21) |
+| Translation from natural language | Jackson et al. (2024), "From natural language to simulations: applying AI to automate simulation modelling of logistics systems" (S14) |
+| Model auto-configuration | Li et al. (2026), "A Chain-of-Thought-Based Model Auto-Configuration Method for Customized Production Simulation" (S19) |
+| Model discovery | Cheng and Matta (2026), "Discrete-Event System Model Discovery under Observational Ambiguity: Counterexample Generation via Spectral Learning" (S07) |
+| Generative digital twins | Hsu et al. (2026), "Generative Digital Twins: Vision-Language Simulation Models for Executable Industrial Systems" (S13) |
 
 ## Licence
 
